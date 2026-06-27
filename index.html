@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=tanker@400&f[]=satoshi@400&f[]=alpino@400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <header>
+    <nav class="navbar">
+      <h1 class="nav-logo">Portfolio</h1>
+      <div>
+        <a class="nav" href="#hero">Home</a>
+        <a class="nav" href="#about">About</a>
+        <a class="nav" href="#skills">Skills</a>
+        <a class="nav" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <body>
+    <video id="background-video" autoplay muted loop playsinline>
+      <source src="./assets/img/12421434_640_360_30fps.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <div class="video-overlay"></div>
+
+    <main class="hero" id="hero">
+      <section>
+        <div>
+          <img
+            class="hero-img"
+            src="./assets/img/foto-abis-band.jpeg"
+            alt="profile-img"
+          />
+        </div>
+        <div class="hero-content">
+          <h2>Melvino Aldein</h2>
+          <h3>Web Developer</h3>
+          <a class="CTA" href="#project">See My projects</a>
+        </div>
+      </section>
+    </main>
+    <section class="about" id="about">
+      <div class="about-layout">
+        <img
+          class="about-img"
+          src="./assets/img/foto-diperahu.jpg"
+          alt="about-img"
+        />
+      </div>
+      <div class="about-content">
+        <h2>About Me</h2>
+        <p>
+          I'm Melvino Aldein, a full-stack developer capable of building
+          flexible, modern, and scalable websites. After two years of studying
+          and building 10 projects, I've found myself passionate about the
+          current world of technology, such as artificial intelligence and
+          machine learning, and overcoming various challenges that have helped
+          me grow. However, even though I live in the era of artificial
+          intelligence, I still utilize my skills and use artificial
+          intelligence wisely.
+        </p>
+        <div class="info">
+          <div class="info-content">
+            <h3>Project</h3>
+            <p>3<span>+</span></p>
+          </div>
+          <div class="info-content">
+            <h3>Client</h3>
+            <p>2<span>+</span></p>
+          </div>
+          <div class="info-content">
+            <h3>Experient</h3>
+            <p>2<span>+</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="tools-project" id="skills">
+      <h2>Skills</h2>
+      <div class="navbar-layout">
+        <nav class="navbar-tools">
+          <a class="nav" href="#tools">Tools</a>
+          <a class="nav" href="#project">Projects</a>
+          <a class="nav" href="#certificate">certificate</a>
+        </nav>
+      </div>
+
+      <div class="slider-container">
+        <div class="slides-wrapper">
+          <div class="tools" id="tools">
+            <h3>My profesional skills</h3>
+            <div class="tools-grid">
+              <div class="content">
+                <div class="img-layout">
+                  <img
+                    class="img-tools"
+                    src="./assets/img/HTML5_logo_and_wordmark.svg"
+                    alt="HTML5 Logo"
+                  />
+                </div>
+                <div class="title-layout">
+                  <h5>HTML</h5>
+                  <p>Language</p>
+                </div>
+              </div>
+              <div class="content">
+                <div class="img-layout">
+                  <img
+                    class="img-tools"
+                    src="./assets/img/css.png"
+                    alt="CSS Logo"
+                  />
+                </div>
+                <div class="title-layout">
+                  <h5>CSS</h5>
+                  <p>Language</p>
+                </div>
+              </div>
+              <div class="content">
+                <div class="img-layout">
+                  <img
+                    class="img-tools"
+                    src="./assets/img/javascript-logo.png"
+                    alt="JS Logo"
+                  />
+                </div>
+                <div class="title-layout">
+                  <h5>Javascript</h5>
+                  <p>Language</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project" id="project">
+            <h3>My project</h3>
+            <a class="content" href="https://janji-jawa.netlify.app/">
+              <div class="img-layout">
+                <img class="img-tools" src="./assets/img/web-kedai-kopi.png" />
+              </div>
+              <div class="title-layout">
+                <h5>janji-jawa</h5>
+                <p>Website</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="certificate" id="certificate">
+            <h3>My certificate</h3>
+            <h3>Melvino has not made a certificate yet</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="contact-layout" id="contact">
+        <form class="contact">
+          <h2>Contact</h2>
+          <label for="name">Your Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Input Your Name"
+          />
+          <label for="email">Your Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Input Your Email"
+          />
+          <label for="textarea">Your feedback</label>
+          <textarea placeholder="Input your text"></textarea>
+          <button type="submit" class="contact-button">Enter</button>
+        </form>
+        <div class="maps">
+          <h2>Maps</h2>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126829.29180930366!2d106.7094901040199!3d-6.5951867394254355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c5b7ad0f824b%3A0x4c71fd1b0b8ae76d!2sKota%20Bogor%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1780649432632!5m2!1sid!2sid"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>Tautan</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skils">Skills</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Article category</h3>
+          <p>Portfolio</p>
+          <p>Life style</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 created by
+          <a href="https://www.instagram.com/vinoaldein/">Melvino Aldein</a>.
+          Hak Cipta Dilindungi.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
